@@ -4,13 +4,13 @@
 >
 > 同时收录国内外大模型 中转 / Token 服务商的报价与连通状态。
 
-**更新时间**　`2026-12-04 11:46`（UTC+8）　·　**收录站点**　531 个
+**更新时间**　`2026-12-04 15:09`（UTC+8）　·　**收录站点**　540 个
 
 > 🟢 可用　🟡 较慢　🔴 不可达　·　倍率 **1x = 官方原价**，数值越小越便宜
 
 | 站点 | 最低倍率 | 状态 | 支持模型 | 说明 |
 | :--- | ---: | :---: | :--- | :--- |
-| [BudsAI](https://apichat.budsin.dev/) | **0.0104x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格处于最低一档，收录 12 个模型 |
+| [BudsAI](https://apichat.budsin.dev/) | **0.0104x** | 🔴 不可达 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格处于最低一档，当前不可达，收录 12 个模型 |
 | [AigateGo](https://aigatego.com/) | **0.0278x** | 🟢 可用 | GPT / Claude / DeepSeek / Grok | 价格处于最低一档，收录 4 个模型 |
 | [tallius.ai API Gateway](https://api.tallius.ai/) | **0.0594x** | 🟢 可用 | GPT / DeepSeek | 价格偏低，收录 2 个模型 |
 | [Token-X](https://token-x.com/) | **0.0667x** | 🟢 可用 | GPT | 价格偏低，收录 1 个模型 |
@@ -28,31 +28,33 @@
 | [Sta1n](https://cdn.sta1n.cn/) | **0.112x** | 🟡 较慢 | Claude / Gemini / DeepSeek / GLM / Kimi / 豆包 / Mist… | 价格偏低，响应偏慢，收录 8 个模型 |
 | [RunAPI:全球领先的API聚合平台](https://runapi.host/) | **0.1125x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
 | [Mxyhi](https://airouter.mxyhi.com/) | **0.114x** | 🟢 可用 | GPT / Claude / Grok / 图片/视频 | 价格偏低，收录 4 个模型 |
+| [EazyData API](https://eazydata.org/) | **0.1271x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 11 个模型 |
 | [APIYI](https://api.apiyi.com/) | **0.1316x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 12 个模型 |
-| [AIHub 模型网关控制台](https://claudeaihub.cloud/) | **0.1333x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 8 个模型 |
+| [AIHub 模型网关控制台](https://claudeaihub.cloud/) | **0.1333x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，响应偏慢，收录 8 个模型 |
 | [Bjhuiqu](https://api.bjhuiqu.net/) | **0.137x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 10 个模型 |
 | [Laozhang](https://api2.laozhang.ai/) | **0.14x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 12 个模型 |
 | [Oaibest](https://api.oaibest.com/) | **0.1422x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
 | [Access 100+ AI Models in One API, Sav…](https://aiapi.world/) | **0.1451x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 9 个模型 |
-| [222650156](https://222650156.xyz/) | **0.1452x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 8 个模型 |
-| [API中转站](https://4zapi.com/) | **0.1467x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
-| [Levogat](https://api.levogat.com/) | **0.1467x** | 🟢 可用 | Claude / Gemini / DeepSeek | 价格偏低，收录 3 个模型 |
-| [OpenLux](https://api.openlux.ai/) | **0.1467x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
-| [Token173](https://token173.net/) | **0.1467x** | 🟢 可用 | Claude / Gemini / DeepSeek | 价格偏低，收录 3 个模型 |
-| [Tryallapi](https://tryallapi.com/) | **0.1467x** | 🟢 可用 | Claude / Gemini / DeepSeek | 价格偏低，收录 3 个模型 |
-| [欢迎使用超稳API](https://apiniuma.com/) | **0.1467x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | GPT-6.1 Sol 可用 Codex-Gpt-1（0.07354）至 Openai-Gpt-2 等分组，Claud… |
-| [蓝博API（Lanbuff）](https://lanbuff.app/) | **0.1467x** | 🟢 可用 | Claude | 付费多模型 API 入口，OpenAI 兼容，公开价格目录含 GPT、Claude、Gemini 等模型 |
-| [首页 - 深流 API](https://api.deepflowapi.com/) | **0.1467x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
-| [MaynorAPI](https://apipro.maynor1024.live/) | **0.1467x** | 🟡 较慢 | gpt-5 / gpt-5.1 / gpt-5.2 / gpt-5.4 / gpt-5.5 / g… | 价格偏低，响应偏慢，收录 80 个模型，型号较全 |
+| [222650156](https://222650156.xyz/) | **0.1452x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，响应偏慢，收录 8 个模型 |
 | [Nat6](https://pro.nat6.net/) | **0.1487x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Qwen / GLM / Kimi | 价格偏低，收录 7 个模型 |
 | [Bblabu](https://api.bblabu.cn/) | **0.1497x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kimi | 价格偏低，收录 7 个模型 |
+| [API中转站](https://4zapi.com/) | **0.15x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
 | [Code-cli](https://code-cli.cn/) | **0.15x** | 🟢 可用 | — | 价格偏低 |
+| [Levogat](https://api.levogat.com/) | **0.15x** | 🟢 可用 | Claude / Gemini / DeepSeek | 价格偏低，收录 3 个模型 |
+| [MaynorAPI](https://apipro.maynor1024.live/) | **0.15x** | 🟢 可用 | gpt-5 / gpt-5.1 / gpt-5.2 / gpt-5.4 / gpt-5.5 / g… | 价格偏低，收录 80 个模型，型号较全 |
+| [OpenLux](https://api.openlux.ai/) | **0.15x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
 | [Prorisehub](https://us.prorisehub.com/) | **0.15x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 12 个模型 |
 | [ToCodex](https://user.tocodex.com/) | **0.15x** | 🟢 可用 | GPT / Gemini / DeepSeek / Grok / GLM / Kimi | 价格偏低，收录 6 个模型 |
+| [Token173](https://token173.net/) | **0.15x** | 🟢 可用 | Claude / Gemini / DeepSeek | 价格偏低，收录 3 个模型 |
+| [Tryallapi](https://tryallapi.com/) | **0.15x** | 🟢 可用 | Claude / Gemini / DeepSeek | 价格偏低，收录 3 个模型 |
+| [欢迎使用超稳API](https://apiniuma.com/) | **0.15x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | GPT-6.1 Sol 可用 Codex-Gpt-1（0.07354）至 Openai-Gpt-2 等分组，Claud… |
+| [蓝博API（Lanbuff）](https://lanbuff.app/) | **0.15x** | 🟢 可用 | Claude | 付费多模型 API 入口，OpenAI 兼容，公开价格目录含 GPT、Claude、Gemini 等模型 |
+| [首页 - 全智API,AI大模型API中转站接口平台,ChatGPT AP…](https://quanzil.com/) | **0.15x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
+| [首页 - 深流 API](https://api.deepflowapi.com/) | **0.15x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
 | [Cn](https://cn.chatapi.app/) | **0.15x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，响应偏慢，收录 14 个模型 |
 | [Crazyrouter](https://crazyrouter.com/) | **0.15x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，响应偏慢，收录 12 个模型 |
 | [艾可 API](https://ai.wisech.com/) | **0.1535x** | 🟢 可用 | deepseek-v4-pro / deepseek-v4-flash / deeps… | 价格偏低，收录 37 个模型，型号较全 |
-| [nekoapi](https://api.nekoapi.com/) | **0.1556x** | 🟡 较慢 | gpt-5 / gpt-5.1 / gpt-5.2 / gpt-5.4 / gpt-5.5 / g… | 价格偏低，响应偏慢，收录 80 个模型，型号较全 |
+| [首页 - AnyAIGC 企业级AI大模型API接口聚合平台](https://anyaigc.ai/) | **0.1537x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
 | [Wolfoxlabs](https://oua-cdn.wolfoxlabs.xyz/) | **0.1595x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek | 价格偏低，收录 4 个模型 |
 | [Ethancode](https://api.ethancode.xyz/) | **0.16x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kim… | 价格偏低，收录 8 个模型 |
 | [YisamaAPI](https://api.yisama.asia/) | **0.1667x** | 🟢 可用 | GPT / Claude / DeepSeek / Qwen / GLM / Kimi | 价格偏低，收录 6 个模型 |
@@ -69,39 +71,37 @@
 | [Realseek](https://ai.realseek.wiki/) | **0.1867x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 10 个模型 |
 | [Aimoniker](https://aimoniker.top/) | **0.1871x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 9 个模型 |
 | [203236](https://api.203236.xyz/) | **0.1875x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
+| [Catrouter](https://catrouter.net/) | **0.1875x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 11 个模型 |
 | [4sapi](https://4sapi.org/) | **0.1923x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 11 个模型 |
 | [Proaiapi](https://proaiapi.tech/) | **0.195x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek | 价格偏低，收录 4 个模型 |
-| [S3AI API](https://ai.furry.vg/) | **0.1992x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 10 个模型 |
+| [S3AI API](https://ai.furry.vg/) | **0.1992x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，响应偏慢，收录 10 个模型 |
 | [AI快站](https://aifast.club/) | **0.2x** | 🟢 可用 | — | 价格偏低 |
 | [首页 - 聚合api，大模型api，视频api，代码模型，视频生成](https://aiyiwei.vip/) | **0.2x** | 🟢 可用 | — | 价格偏低 |
+| [Infistar](https://www.infistar.cc/) | **0.2011x** | 🟢 可用 | Claude / DeepSeek | 价格偏低，收录 2 个模型 |
 | [Aokapi](https://aokapi.com/) | **0.2017x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 9 个模型 |
-| [Infistar](https://www.infistar.cc/) | **0.2055x** | 🟢 可用 | Claude / DeepSeek | 价格偏低，收录 2 个模型 |
 | [9527](https://9527.codes/) | **0.2069x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / GLM | 价格偏低，收录 5 个模型 |
 | [Openapi](https://chat.openapi.wang/) | **0.2115x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kim… | 价格偏低，收录 10 个模型 |
 | [Geekerone](https://aigateway.geekerone.top/) | **0.2133x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 13 个模型 |
 | [咕嘎咕嘎](https://ai.xmiaom.com/) | **0.2143x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 8 个模型 |
-| [Catrouter](https://catrouter.net/) | **0.2167x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 11 个模型 |
-| [Fishxcode](https://doc.fishxcode.com/) | **0.2222x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek | 价格偏低，收录 4 个模型 |
+| [nekoapi](https://api.nekoapi.com/) | **0.2179x** | 🟡 较慢 | gpt-5 / gpt-5.1 / gpt-5.2 / gpt-5.4 / gpt-5.5 / g… | 价格偏低，响应偏慢，收录 80 个模型，型号较全 |
 | [Ai-one](https://ai-one.vip/) | **0.223x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 12 个模型 |
 | [Kuaipao](https://kuaipao.ai/) | **0.223x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 12 个模型 |
 | [AruHub](https://aruhub.com/) | **0.2241x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Qwen / GLM / Kimi | 价格偏低，收录 7 个模型 |
-| [星云智联API](https://api.xincloud.top/) | **0.237x** | 🔴 不可达 | Claude / Gemini / DeepSeek / Qwen / GLM / Kimi / 豆包 | 价格偏低，当前不可达，收录 7 个模型 |
+| [GcmodAi](https://gcmod.bond/) | **0.2241x** | 🟢 可用 | GPT / DeepSeek / GLM | 价格偏低，收录 3 个模型 |
 | [Mcapple](https://api.mcapple.top/) | **0.24x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 9 个模型 |
-| [Yibuapi](https://yibuapi.com/) | **0.24x** | 🟢 可用 | Claude / DeepSeek / Qwen | 价格偏低，收录 3 个模型 |
 | [球球Token](https://qiuqiutoken.net/) | **0.24x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kim… | 价格偏低，收录 8 个模型 |
+| [Yibuapi](https://yibuapi.com/) | **0.24x** | 🟡 较慢 | Claude / DeepSeek / Qwen | 价格偏低，响应偏慢，收录 3 个模型 |
 | [Codex Relay](https://codex-relay.codes/) | **0.2462x** | 🟢 可用 | gpt-5.5 / gpt-5.6-sol / gpt-5.6-luna / gpt-5.… | 注册可获得 $10 API 额度 |
 | [8sToken](https://8stoken.com/) | **0.25x** | 🟢 可用 | — | 这个站比较看重模型原生质量与调用稳定性，强调拒绝降配缩水、多层套壳和公网限速，主打满血官方模型，并搭配企业级私有高速线… |
 | [APIPro](https://key.wenwen-ai.com/) | **0.25x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 12 个模型 |
 | [Amapi](https://amapi.ai/) | **0.25x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / GLM / Kimi / 图片/… | 价格偏低，收录 7 个模型 |
-| [Beehears](https://ai.beehears.com/) | **0.25x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格偏低，收录 12 个模型 |
 | [IKunCode](https://api.ikuncode.cc/) | **0.2534x** | 🟡 较慢 | gpt-5.6-sol / gpt-5.6-terra / claude-opus-5… | 价格偏低，响应偏慢，收录 35 个模型，型号较全 |
 | [Ikuncode](https://api.ikuncode.ai/) | **0.2534x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kimi | 价格偏低，响应偏慢，收录 7 个模型 |
+| [API Nebula](https://apinebula.ai/) | **0.2564x** | 🟢 可用 | gpt-5.6-sol / claude-opus-5 / claude-fable-… | Claude 与 Grok 最低约 0.0747x，Gemini 约 0.1196x，GPT Image 2/2.5 … |
 | [KFCV50API](https://kfcv50.link/) | **0.2564x** | 🟡 较慢 | gpt-5 / gpt-5.1 / gpt-5.2 / gpt-5.4 / gpt-5.5 / g… | 价格偏低，响应偏慢，收录 80 个模型，型号较全 |
 | [AI Tokens Flux](https://aitokensflux.com/) | **0.2667x** | 🟢 可用 | GPT / Claude / Grok / 图片/视频 | 价格偏低，收录 4 个模型 |
 | [Strong-api](https://api.strong-api.top/) | **0.2667x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kimi | 价格偏低，收录 7 个模型 |
-| [aabao](https://api.aabao.top/) | **0.2667x** | 🟢 可用 | gpt-5 / gpt-5.1 / gpt-5.2 / gpt-5.4 / gpt-5.5 / g… | 价格偏低，收录 80 个模型，型号较全 |
 | [Codexing](https://api.codexing.cn/) | **0.2812x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / GLM / Kimi / 豆包 / … | 价格偏低，收录 8 个模型 |
-| [666api](https://666api.ai/) | **0.285x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kim… | 价格偏低，收录 9 个模型 |
 | [悟空API](https://wkapi.pro/) | **0.2857x** | 🟢 可用 | — | 支持gpt、claude主流模型，opus5.5-claude-max价格是¥5.2(进)26(出)/一百万Token |
 | [Yunhe](https://api.yunhe.one/) | **0.2909x** | 🟢 可用 | GPT / Claude / DeepSeek / GLM / Kimi / 图片/视频 | 价格偏低，收录 6 个模型 |
 | [Hlool API](https://api.hlool.top/) | **0.2933x** | 🟢 可用 | GPT / DeepSeek / Qwen / GLM / Kimi | 价格偏低，收录 5 个模型 |
@@ -113,20 +113,21 @@
 | [Apichatgpt](https://api.apichatgpt.org/) | **0.3077x** | 🟢 可用 | GPT / Claude / Gemini / Grok / 图片/视频 | 按官方价或接近官方价计费，收录 5 个模型 |
 | [免费 API 聚合](https://apipaths.com/) | **0.308x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 公益/免费站，按官方价或接近官方价计费，收录 10 个模型 |
 | [Mooko](https://api.mooko.ai/) | **0.3186x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 9 个模型 |
+| [低价 Claude、GPT API](https://wokey.ai/) | **0.3201x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 9 个模型 |
 | [ApiPorter](https://apiporter.com/) | **0.3207x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok | 按官方价或接近官方价计费，收录 5 个模型 |
-| [Hohocode](https://hohocode.ai/) | **0.3228x** | 🟢 可用 | GPT / Claude | 按官方价或接近官方价计费，收录 2 个模型 |
+| [Hohocode](https://hohocode.ai/) | **0.3228x** | 🟡 较慢 | GPT / Claude | 按官方价或接近官方价计费，响应偏慢，收录 2 个模型 |
 | [Xzncraft](https://ai.xzncraft.cn/) | **0.3262x** | 🟢 可用 | GPT / DeepSeek / Qwen / GLM / Kimi / 图片/视频 | 按官方价或接近官方价计费，收录 6 个模型 |
 | [Moyuu](https://moyuu.cc/) | **0.3297x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 9 个模型 |
-| [YUAPI](https://api.yuaiapi.com/) | **0.3309x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 10 个模型 |
-| [4Router](https://4router.net/) | **0.3333x** | 🟢 可用 | gpt-5.5 / gpt-5.4-pro / gpt-5.6-sol / gpt-5.6… | GptPro-Fast/ccMax-sale 为 0.8x，gift 0.01x 当前不可选 |
-| [4Router](https://4router.ai/) | **0.3333x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / 图片… | 按官方价或接近官方价计费，收录 8 个模型 |
+| [YUAPI](https://api.yuaiapi.com/) | **0.3309x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，响应偏慢，收录 10 个模型 |
 | [999code](https://999code.xyz/) | **0.3333x** | 🟢 可用 | GPT / Claude / DeepSeek / Grok | 按官方价或接近官方价计费，收录 4 个模型 |
+| [Beehears](https://ai.beehears.com/) | **0.3333x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 12 个模型 |
 | [蜂桥 AI（BeeBridge）](https://beeaicloud.com/) | **0.3333x** | 🟢 可用 | — | 双协议中转，Anthropic Messages 与 OpenAI 兼容并存，覆盖 GPT 全系、Claude 全系、… |
-| [Code0](https://code0.ai/) | **0.3409x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 10 个模型 |
-| [API Nebula](https://apinebula.ai/) | **0.3419x** | 🟢 可用 | gpt-5.6-sol / claude-opus-5 / claude-fable-… | Claude 与 Grok 最低约 0.0747x，Gemini 约 0.1196x，GPT Image 2/2.5 … |
+| [Brocoding](https://brocod.ing/) | **0.334x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kimi | 按官方价或接近官方价计费，收录 7 个模型 |
+| [Code0](https://code0.ai/) | **0.3409x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，响应偏慢，收录 10 个模型 |
 | [Qlhazycoder](https://api1.qlhazycoder.top/) | **0.3429x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 12 个模型 |
 | [AGGRE TOKEN](https://aggretoken.com/) | **0.35x** | 🟢 可用 | GPT / Grok | 按官方价或接近官方价计费，收录 2 个模型 |
 | [openaiLabs](https://openai-labs.com/) | **0.35x** | 🟢 可用 | gpt-5 / gpt-5.1 / gpt-5.2 / gpt-5.4 / gpt-5.5 / g… | 按官方价或接近官方价计费，收录 80 个模型，型号较全 |
+| [Kr777](https://b.kr777.top/) | **0.3667x** | 🟢 可用 | GPT / Claude / Gemini / Grok / 图片/视频 / 语音/实时 / 向量/嵌入 | 按官方价或接近官方价计费，收录 7 个模型 |
 | [CoreCode：纯血 Claude Code 中转，官方 Claude …](https://corecode.live/) | **0.3684x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM | 按官方价或接近官方价计费，收录 6 个模型 |
 | [AI Router (airouter.org)](https://airouter.org/) | **0.375x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / 图片/视频 / 语… | 按官方价或接近官方价计费，收录 8 个模型 |
 | [Aijinmi](https://aijinmi.cn/) | **0.375x** | 🟢 可用 | Claude / Gemini / DeepSeek / GLM / Kimi | 按官方价或接近官方价计费，收录 5 个模型 |
@@ -134,15 +135,17 @@
 | [DDTokens](https://ddtnew.com/) | **0.375x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 9 个模型 |
 | [Dragon3api](https://cf.dragon3api.com/) | **0.375x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 8 个模型 |
 | [DragonAPI](https://newapi.dragon3api.com/) | **0.375x** | 🟢 可用 | gpt-5.6 / gpt-5.6-sol / gpt-5.6-terra / claud… | 这个站主要面向程序员，支持 GPT、Claude 以及图片和视频模型，模型覆盖比较全面 |
-| [Kr777](https://b.kr777.top/) | **0.375x** | 🟢 可用 | GPT / Claude / Gemini / Grok / 图片/视频 / 语音/实时 / 向量/嵌入 | 按官方价或接近官方价计费，收录 7 个模型 |
 | [Liangrekui](https://api.liangrekui.com/) | **0.375x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 10 个模型 |
 | [Pixel API](https://api.ai-pixel.online/) | **0.375x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 10 个模型 |
+| [4Router](https://4router.net/) | **0.4x** | 🟢 可用 | gpt-5.5 / gpt-5.4-pro / gpt-5.6-sol / gpt-5.6… | GptPro-Fast/ccMax-sale 为 0.8x，gift 0.01x 当前不可选 |
+| [4Router](https://4router.ai/) | **0.4x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / 图片… | 按官方价或接近官方价计费，收录 8 个模型 |
 | [Factory.pub](https://factory.pub/) | **0.4x** | 🟢 可用 | GPT / Claude / DeepSeek / Grok / GLM | 按官方价或接近官方价计费，收录 5 个模型 |
 | [Songsongcard](https://ai.songsongcard.shop/) | **0.4x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，响应偏慢，收录 14 个模型 |
 | [988665](https://988665.xyz/) | **0.4091x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 9 个模型 |
 | [CheapAI](https://cheapai.info/) | **0.4167x** | 🟢 可用 | gpt-5.4 / gpt-5.5 / gpt-5.6-sol / gpt-5.6-lun… | 按官方价或接近官方价计费，收录 31 个模型，型号较全 |
 | [3seeker](https://3seeker.site/) | **0.4192x** | 🟢 可用 | GPT / Claude / Gemini / Grok | 按官方价或接近官方价计费，收录 4 个模型 |
 | [Aitokenyes](https://aitokenyes.com/) | **0.439x** | 🟢 可用 | GPT / Claude / DeepSeek / Grok / 图片/视频 | 按官方价或接近官方价计费，收录 5 个模型 |
+| [Fishxcode](https://doc.fishxcode.com/) | **0.4444x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek | 按官方价或接近官方价计费，收录 4 个模型 |
 | [AXO AI](https://axoai.cc/) | **0.4457x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / GLM / Kimi / 图片/… | 按官方价或接近官方价计费，收录 7 个模型 |
 | [Wmbai](https://api.wmbai.com/) | **0.45x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / 图片/… | 按官方价或接近官方价计费，收录 7 个模型 |
 | [Gwlink](https://gwlink.cc/) | **0.4545x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kim… | 按官方价或接近官方价计费，收录 10 个模型 |
@@ -152,6 +155,7 @@
 | [Drag API](https://dragtokens.com/) | **0.4688x** | 🟢 可用 | GPT / Claude / Gemini / Grok | 按官方价或接近官方价计费，收录 4 个模型 |
 | [Krisphyn](https://api.krisphyn.cc/) | **0.4688x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 9 个模型 |
 | [星桥 API](https://newapi.xingqiaoapi.cn/) | **0.475x** | 🟢 可用 | — | 基于 New API 的第三方中转，价格页可见 gpt-6.1-sol、gpt-6-sol、gpt-6-astra 等… |
+| [Jucodex](https://jucodex.com/) | **0.48x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，响应偏慢，收录 9 个模型 |
 | [Nionio2026](https://api.nionio2026.xyz/) | **0.49x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kimi | 按官方价或接近官方价计费，收录 7 个模型 |
 | [6345ywz](https://api.6345ywz.cn/) | **0.5x** | 🟢 可用 | GPT / Gemini / DeepSeek / Grok / Qwen / GLM / Kimi / … | 按官方价或接近官方价计费，收录 11 个模型 |
 | [67](https://api.67.si/) | **0.5x** | 🟢 可用 | GPT / Grok / Qwen | 按官方价或接近官方价计费，收录 3 个模型 |
@@ -164,19 +168,20 @@
 | [Mochiapi](https://mochiapi.com/) | **0.5x** | 🟢 可用 | GPT / Claude / Grok | 按官方价或接近官方价计费，收录 3 个模型 |
 | [Modelflare](https://origin.modelflare.dev/) | **0.5x** | 🟢 可用 | gpt-5.4 / gpt-5.5 / gpt-5.6-sol / gpt-5.6-ter… | 这家站有个特惠活动，单笔充值 US$20 后可解锁 GPT 特惠分组，这个组很便宜，解锁这个组后GPT‑5.6‑Sol… |
 | [Modelflare AI API Gateway](https://modelflare.dev/) | **0.5x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 9 个模型 |
-| [Xlyun](https://ai.xlyun.pro/) | **0.5x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 8 个模型 |
 | [deepkey.top](https://deepkey.top/) | **0.5x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 11 个模型 |
 | [deepkey.top](https://us.deepkey.top/) | **0.5x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 11 个模型 |
 | [otter Link](https://otterl.com/) | **0.5x** | 🟢 可用 | gpt-5.6-sol / gpt-5.6-terra / gpt-5.6-sol-o… | 按官方价或接近官方价计费，收录 48 个模型，型号较全 |
 | [大汉 API](https://ai.dahanxingbang.dpdns.org/) | **0.5x** | 🟢 可用 | — | 福利站 · 邮箱注册 + 每日签到续命，Anthropic / OpenAI 双协议直连，模型清单与倍率要登录后台才看… |
 | [时脉API（ShimaiAPI）- GPT API 中转站与接入服务](https://shimaiapi.com/) | **0.5x** | 🟢 可用 | GPT / 图片/视频 | 按官方价或接近官方价计费，收录 2 个模型 |
 | [Morecode](https://api.morecode.top/) | **0.5x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，响应偏慢，收录 8 个模型 |
+| [Xlyun](https://ai.xlyun.pro/) | **0.5x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，响应偏慢，收录 8 个模型 |
 | [灵犀算力](https://aitoken888.com/) | **0.5079x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kimi | 按官方价或接近官方价计费，收录 7 个模型 |
 | [Xem8k5](https://ai.xem8k5.top/) | **0.5224x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kimi | 按官方价或接近官方价计费，收录 7 个模型 |
+| [666api](https://666api.ai/) | **0.525x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kim… | 按官方价或接近官方价计费，收录 9 个模型 |
 | [Aigc-token](https://aigc-token.com/) | **0.5293x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 11 个模型 |
-| [大白AI](https://ai1.dbcc.cc.cd/) | **0.5333x** | 🟢 可用 | OpenAI / Gemini / Grok / DeepSeek | 架构的低价中转，支持 Claude、GPT、Gemini、Grok、DeepSeek、GLM，同时兼容 OpenAI、… |
+| [aabao](https://api.aabao.top/) | **0.5333x** | 🟢 可用 | gpt-5 / gpt-5.1 / gpt-5.2 / gpt-5.4 / gpt-5.5 / g… | 按官方价或接近官方价计费，收录 80 个模型，型号较全 |
 | [网站已迭代](https://180txt.cn/) | **0.5333x** | 🟢 可用 | GPT / Claude / Gemini / Grok / Kimi / 图片/视频 | 按官方价或接近官方价计费，收录 6 个模型 |
-| [1yuanapi](https://1yuanapi.com/) | **0.5333x** | 🔴 不可达 | GPT / Claude / Gemini / DeepSeek / Grok / GLM | 按官方价或接近官方价计费，当前不可达，收录 6 个模型 |
+| [大白AI](https://ai1.dbcc.cc.cd/) | **0.5333x** | 🟡 较慢 | OpenAI / Gemini / Grok / DeepSeek | 架构的低价中转，支持 Claude、GPT、Gemini、Grok、DeepSeek、GLM，同时兼容 OpenAI、… |
 | [555codex](https://555codex.xyz/) | **0.5571x** | 🟢 可用 | GPT / Claude / DeepSeek / Qwen / GLM / Kimi | 按官方价或接近官方价计费，收录 6 个模型 |
 | [R8API](https://r8api.com/) | **0.5714x** | 🟢 可用 | Claude / DeepSeek / GLM | 运营方自荐：美元按量计费，站内充值 ¥7 = $1 额度，公开价格接口列出 GPT / Claude / DeepSe… |
 | [Agentapi](https://agentapi.one/) | **0.5833x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok | 按官方价或接近官方价计费，收录 5 个模型 |
@@ -202,9 +207,7 @@
 | [山海渡](https://ai-api.pro/) | **0.6346x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM | 按官方价或接近官方价计费，收录 6 个模型 |
 | [77code](https://77code.cn/) | **0.6667x** | 🟢 可用 | GPT / Claude | 按官方价或接近官方价计费，收录 2 个模型 |
 | [77code](https://77code.fun/) | **0.6667x** | 🟢 可用 | GPT / Claude | 按官方价或接近官方价计费，收录 2 个模型 |
-| [AI算力超市](https://aiapi.market/) | **0.6667x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 11 个模型 |
 | [LinkAGI](https://api.linktoagi.com/) | **0.6667x** | 🟢 可用 | gpt-5.6 / gpt-5.6-sol / gpt-5.6-terra / claud… | 人民币按量计费，gpt-6.1-sol / Plus 标准短上下文（≤272K）输入 ¥0.36、输出 ¥1.80 /… |
-| [即刻Router](https://api.routellm.cn/) | **0.6667x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 10 个模型 |
 | [Coderplan](https://coderplan.ai/) | **0.675x** | 🟢 可用 | GPT / Claude / Gemini | 按官方价或接近官方价计费，收录 3 个模型 |
 | [Aixia](https://aiapi.aixia.tech/) | **0.7083x** | 🟢 可用 | Claude | 按官方价或接近官方价计费，收录 1 个模型 |
 | [Beefapi](https://beefapi.com/) | **0.7143x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 8 个模型 |
@@ -219,7 +222,7 @@
 | [诺玛AI](https://as.apinoma.com/) | **0.75x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Kimi / 图片… | 按官方价或接近官方价计费，收录 7 个模型 |
 | [Gerlant](https://lantapi.top/) | **0.7643x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 8 个模型 |
 | [ZeroShell](https://zeroshell.top/) | **0.7765x** | 🟡 较慢 | — | 运营方自荐：站内额度 ¥1 = $1，注册开放，需邮箱验证 |
-| [Aiaizz](https://aiaizz.com/) | **0.7955x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，响应偏慢，收录 9 个模型 |
+| [Aiaizz](https://aiaizz.com/) | **0.7955x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 9 个模型 |
 | [Huan666](https://ai.huan666.de/) | **0.7968x** | 🟢 可用 | Claude / DeepSeek / GLM / Kimi | 按官方价或接近官方价计费，收录 4 个模型 |
 | [AI兽](https://aiapikey.net/) | **0.8x** | 🟢 可用 | GPT / Claude / Gemini | 按官方价或接近官方价计费，收录 3 个模型 |
 | [Jasper](https://api.yjs.im/) | **0.8x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 10 个模型 |
@@ -229,17 +232,15 @@
 | [Fuelapi](https://fuelapi.top/) | **0.8333x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / 图片/视频 | 按官方价或接近官方价计费，收录 5 个模型 |
 | [Luccc](https://api.luccc.uk/) | **0.8333x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Kimi | 按官方价或接近官方价计费，收录 5 个模型 |
 | [年华 API](https://us-3.nianhuaapi.com/) | **0.8333x** | 🟢 可用 | — | 公益/免费站，按官方价或接近官方价计费 |
+| [New API](https://panel.model-port.xyz/) | **0.85x** | 🟢 可用 | GPT / Claude / DeepSeek / Qwen / GLM / Kimi / 图片/视频 | 按官方价或接近官方价计费，收录 7 个模型 |
 | [New API](https://ai.1tim.com/) | **0.8571x** | 🟢 可用 | — | 按官方价或接近官方价计费 |
 | [Claude Agent](https://claudeagent.com.cn/) | **0.8929x** | 🟢 可用 | — | 限时福利组可体验 DeepSeek、GLM 和 MiniMax，另有 Claude 官转，有用户反馈回答质量好 |
-| [NodeX](https://api.nodexapi.it.com/) | **0.9231x** | 🟢 可用 | GPT / Claude / Gemini | 按官方价或接近官方价计费，收录 3 个模型 |
 | [Uu6](https://api.uu6.top/) | **0.9333x** | 🟢 可用 | GPT / Claude | 按官方价或接近官方价计费，收录 2 个模型 |
 | [Chintao AI](https://chintao.ai/) | **0.975x** | 🟢 可用 | — | 按官方价或接近官方价计费 |
-| [123linktoken](https://123linktoken.com/) | **1x** | 🟢 可用 | GPT / Claude / DeepSeek / GLM / Kimi | 按官方价或接近官方价计费，收录 5 个模型 |
 | [2api](https://2api.cloud/) | **1x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Kimi / 图片/视频 | 按官方价或接近官方价计费，收录 6 个模型 |
 | [39ai](https://39ai.me/) | **1x** | 🟢 可用 | — | 按官方价或接近官方价计费 |
 | [8t](https://deponia.8t.chat/) | **1x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / GLM / Kimi | 按官方价或接近官方价计费，收录 6 个模型 |
 | [91Token工厂](https://91token.com/) | **1x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kim… | 按官方价或接近官方价计费，收录 9 个模型 |
-| [923578](https://hjmapi.923578.xyz/) | **1x** | 🟢 可用 | — | 按官方价或接近官方价计费 |
 | [987xyz](https://987xyz.com/) | **1x** | 🟢 可用 | GPT / Claude / Gemini / Grok / 图片/视频 | 按官方价或接近官方价计费，收录 5 个模型 |
 | [AI API Gateway, Model Router & Market…](https://subrouter.ai/) | **1x** | 🟢 可用 | — | 按官方价或接近官方价计费 |
 | [AI Incs：面向开发者的 Claude API，官方价 3 折](https://aiincs.net/) | **1x** | 🟢 可用 | Claude | 按官方价或接近官方价计费，收录 1 个模型 |
@@ -261,25 +262,28 @@
 | [Huainova 公益站](https://ai.huaibao.top/) | **1x** | 🟢 可用 | — | 公益/免费站，按官方价或接近官方价计费 |
 | [Juxingai](http://juxingai.xyz/) | **1x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / GLM / Kimi | 按官方价或接近官方价计费，收录 6 个模型 |
 | [Mzlone](https://mzlone.top/) | **1x** | 🟢 可用 | GPT / Claude / Gemini | 按官方价或接近官方价计费，收录 3 个模型 |
-| [New API](https://panel.model-port.xyz/) | **1x** | 🟢 可用 | GPT / Claude / DeepSeek / Qwen / GLM / Kimi / 图片/视频 | 按官方价或接近官方价计费，收录 7 个模型 |
+| [PrimeRouter](http://primerouter.ai/) | **1x** | 🟢 可用 | GPT / Claude / Grok | 按官方价或接近官方价计费，收录 3 个模型 |
 | [Tinypx](https://ai.tinypx.top/) | **1x** | 🟢 可用 | GPT / DeepSeek / 图片/视频 | 按官方价或接近官方价计费，收录 3 个模型 |
 | [Wuyinai](https://api.wuyinai.cc/) | **1x** | 🟢 可用 | GPT / Claude | 按官方价或接近官方价计费，收录 2 个模型 |
 | [Yixia](https://api.yixia.ai/) | **1x** | 🟢 可用 | GPT / Claude / Gemini / Grok | 按官方价或接近官方价计费，收录 4 个模型 |
 | [xjai-new](https://new.xjai.cc/) | **1x** | 🟢 可用 | OpenAI | 按官方价或接近官方价计费，收录 1 个模型 |
+| [即刻Router](https://api.routellm.cn/) | **1x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 按官方价或接近官方价计费，收录 10 个模型 |
 | [词元树](https://aitreez.com/) | **1x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / 豆包 / 图片/视频 | 公益/免费站，按官方价或接近官方价计费，收录 7 个模型 |
-| [PrimeRouter](http://primerouter.ai/) | **1x** | 🟡 较慢 | GPT / Claude / Grok | 按官方价或接近官方价计费，响应偏慢，收录 3 个模型 |
+| [123linktoken](https://123linktoken.com/) | **1x** | 🟡 较慢 | GPT / Claude / DeepSeek / GLM / Kimi | 按官方价或接近官方价计费，响应偏慢，收录 5 个模型 |
+| [923578](https://hjmapi.923578.xyz/) | **1x** | 🟡 较慢 | — | 按官方价或接近官方价计费，响应偏慢 |
 | [Qzz](https://aicli.qzz.io/) | **1x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok | 按官方价或接近官方价计费，响应偏慢，收录 5 个模型 |
 | [Code-relay](https://api.code-relay.com/) | **1x** | 🔴 不可达 | — | 按官方价或接近官方价计费，当前不可达 |
 | [Yomi API](https://console.yomiapi.com/) | **1.0345x** | 🟢 可用 | gpt-5.5 / gpt-5.6-sol / gpt-5.6-luna / gpt-5.… | Yomi API主要面向 AI 编程和图片创作用户，支持 GPT、Claude、Gemini、Grok，以及 Deep… |
 | [Yomi API](https://yomiapi.com/) | **1.0345x** | 🟢 可用 | Claude / Gemini / Grok | 运营方自荐：公开价格接口列出 GPT / Claude / Gemini / Grok / 国模分组，按官方美元价乘分… |
 | [Yomi API](https://api.yomiapi.com/) | **1.0345x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM / Kim… | 价格高于官方价，收录 8 个模型 |
-| [noonoo.ai](https://noonoo.ai/) | **1.0448x** | 🟢 可用 | GPT / Claude / 图片/视频 | 价格高于官方价，收录 3 个模型 |
+| [noonoo.ai](https://noonoo.ai/) | **1.0448x** | 🟡 较慢 | GPT / Claude / 图片/视频 | 价格高于官方价，响应偏慢，收录 3 个模型 |
 | [Toporeduce](https://api.toporeduce.cn/) | **1.075x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / GLM | 价格高于官方价，收录 5 个模型 |
 | [Yusr.ai](https://aineapi.com/) | **1.0833x** | 🟢 可用 | GPT / Claude / Gemini / Grok / 图片/视频 | 价格高于官方价，收录 5 个模型 |
 | [Mindeck](https://api.mindeck.cloud/) | **1.1111x** | 🟢 可用 | GPT | 价格高于官方价，收录 1 个模型 |
 | [Xdcn](https://xdcn.top/) | **1.1429x** | 🟢 可用 | GPT / Claude / Gemini / Grok | 价格高于官方价，收录 4 个模型 |
+| [00ccc](https://00ccc.cn/) | **1.25x** | 🟢 可用 | GPT / Claude | 价格高于官方价，收录 2 个模型 |
+| [AI算力超市](https://aiapi.market/) | **1.25x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格高于官方价，收录 11 个模型 |
 | [Kunrouai](https://api.kunrouai.com/) | **1.25x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek | 价格高于官方价，收录 4 个模型 |
-| [00ccc](https://00ccc.cn/) | **1.25x** | 🟡 较慢 | GPT / Claude | 价格高于官方价，响应偏慢，收录 2 个模型 |
 | [KiosAPI](https://kiosapi.com/) | **1.4286x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格高于官方价，收录 11 个模型 |
 | [Neco Api](https://api.sbbbbbbbbb.xyz/) | **1.4694x** | 🟢 可用 | GPT / Claude / Gemini / Grok | 价格高于官方价，收录 4 个模型 |
 | [91kiro](http://91kiro.com/) | **1.5x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Qwen / GLM | 价格高于官方价，收录 6 个模型 |
@@ -294,6 +298,7 @@
 | [Api520](https://api520.pro/) | **1.6836x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / GLM / Kimi | 付费中转站 · 注册送 100 额度、本页邀请再送 100，151 个模型（Claude Opus 4.6~5 / G… |
 | [Api521](https://api521.pro/) | **1.6836x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / GLM / Kimi | 价格高于官方价，收录 6 个模型 |
 | [Api522](https://api522.pro/) | **1.6836x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / GLM / Kimi | 价格高于官方价，收录 6 个模型 |
+| [NodeX](https://api.nodexapi.it.com/) | **1.8462x** | 🟡 较慢 | GPT / Claude / Gemini | 价格高于官方价，响应偏慢，收录 3 个模型 |
 | [SIXAI](https://api.sixai.cc/) | **1.913x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格高于官方价，收录 9 个模型 |
 | [11book](https://11book.ai/) | **2x** | 🟢 可用 | — | 运营方自荐：OpenAI 兼容 Chat Completions 与 Responses，另有 claudecode … |
 | [DayWay](https://dayway.site/) | **2x** | 🟢 可用 | gpt-5.6-sol / gpt-5.6-terra / deepseek-v4-p… | Issue 与用户提供的价格快照：代表性倍率 0.23x，代表模型 gpt-5.6-sol，输入 ¥1.15/1M、输… |
@@ -303,14 +308,13 @@
 | [合聚 API](https://hejuapi.com/) | **2.1667x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / 豆包 | 价格高于官方价，收录 5 个模型 |
 | [sbgpt](https://go.sbgpt.site/) | **2.5x** | 🟢 可用 | gpt-5 / gpt-5.2 / gpt-5-all / gpt-5-pro / gpt-5… | 价格高于官方价，收录 80 个模型，型号较全 |
 | [使用条款与合规须知](https://api.xrl.org.cn/) | **2.5x** | 🟢 可用 | Claude / Gemini | 价格高于官方价，收录 2 个模型 |
-| [Jucodex](https://jucodex.com/) | **2.5x** | 🟡 较慢 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格高于官方价，响应偏慢，收录 9 个模型 |
 | [Youpai](https://console.youpai.de/) | **2.5x** | 🟡 较慢 | GPT / DeepSeek | 价格高于官方价，响应偏慢，收录 2 个模型 |
 | [启源星](https://chuan.sylu.cc/) | **3x** | 🟢 可用 | — | 公益/免费站，价格高于官方价 |
 | [Toumingx](https://api.vps.toumingx.fun/) | **12.1429x** | 🟢 可用 | GPT / Claude / Gemini / Grok | 价格高于官方价，收录 4 个模型 |
 | [68886868](https://api.68886868.xyz/) | **27.7778x** | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 价格高于官方价，收录 9 个模型 |
 | [Huan api](https://api.novalyte.cn/) | **97.2222x** | 🟢 可用 | GPT / Gemini / DeepSeek / Qwen / GLM / Kimi / 豆包 / 图片… | 价格高于官方价，收录 10 个模型 |
+| [1yuanapi](https://1yuanapi.com/) | — | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / GLM | 收录 6 个模型 |
 | [247看 API](https://api.247kan.com/) | — | 🟢 可用 | — | — |
-| [27API](https://27api.com/) | — | 🟢 可用 | — | — |
 | [8888 Api](https://8888.name/) | — | 🟢 可用 | — | — |
 | [ACE TOKEN API](https://acetoken.ai/) | — | 🟢 可用 | — | — |
 | [AGI Relay](https://agi.hachile.org/) | — | 🟢 可用 | — | — |
@@ -324,6 +328,7 @@
 | [API 中转站比价：Claude、GPT、Gemini 中转倍率与词元价格…](https://tokenprice.cc/) | — | 🟢 可用 | — | — |
 | [APIKEY.FAN](https://apikey.fan/) | — | 🟢 可用 | — | — |
 | [APIKEY.FUN](https://apikeyfun.com/) | — | 🟢 可用 | — | — |
+| [APIONE](https://apione.ai/) | — | 🟢 可用 | — | — |
 | [API中转站检测平台](https://model-check.org/) | — | 🟢 可用 | — | — |
 | [API搜](https://apisou.com/) | — | 🟢 可用 | — | — |
 | [Aipipe](https://aipipe.pro/) | — | 🟢 可用 | — | — |
@@ -336,7 +341,6 @@
 | [Beara-API](https://api.beara.top/) | — | 🟢 可用 | — | — |
 | [Berf1](https://ai.berf1.cn/) | — | 🟢 可用 | GPT / DeepSeek / Grok | 收录 3 个模型 |
 | [Blanka](https://api.blanka.cc/) | — | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 收录 10 个模型 |
-| [BlockRun](https://blockrun.ai/) | — | 🟢 可用 | — | — |
 | [Buytoken](https://buytoken.work/) | — | 🟢 可用 | — | — |
 | [CHH](https://api.chhlink.xyz/) | — | 🟢 可用 | — | — |
 | [CX.API](https://api.www-cx-api.cn.mt/) | — | 🟢 可用 | — | — |
@@ -346,7 +350,6 @@
 | [Claude Code, Codex & GPT API](https://cn.origincoder.com/) | — | 🟢 可用 | — | — |
 | [Claude 中转站](https://ccsub.net/) | — | 🟢 可用 | — | — |
 | [Cloudborne](https://api.cloudborne.cn/) | — | 🟢 可用 | — | — |
-| [Code By AI](https://codebyai.net/) | — | 🟢 可用 | OpenAI | 支持 OpenAI、Anthropic、Gemini 协议，官网列出 21 个模型（11 个 Claude、6 个 C… |
 | [CodeKey](https://codekey.ai/) | — | 🟢 可用 | — | — |
 | [Compare AI Models Side by Side](https://isbetter.ai/) | — | 🟢 可用 | — | — |
 | [Cubence](https://cubence.ai/) | — | 🟢 可用 | — | — |
@@ -360,7 +363,6 @@
 | [Earth](https://ai.ai2059.com/) | — | 🟢 可用 | — | — |
 | [Edge API](https://ai.lffm.cn/) | — | 🟢 可用 | — | — |
 | [FastAI 模型](https://fastaitoken.com/) | — | 🟢 可用 | — | — |
-| [FluxionAI](https://fluxionai.space/) | — | 🟢 可用 | — | 这个站模型覆盖比较全面，主流模型基本都有支持，并通过多线路动态调度提升接口可用性，模型表现、响应时间和费用也可以在后台… |
 | [Giao](https://giaolink.com/) | — | 🟢 可用 | — | — |
 | [Grox](https://mcgrox.top/) | — | 🟢 可用 | — | — |
 | [H API](https://hapiopen.cc/) | — | 🟢 可用 | — | — |
@@ -381,21 +383,17 @@
 | [Matrix](https://matrix.mzsjai.com/) | — | 🟢 可用 | — | 统一 API 网关 + 开源应用商店 · 邀请注册送 600 积分，实名再送 2000 |
 | [Mirasim](https://mirasim.ai/) | — | 🟢 可用 | — | Go套餐 $1/月 · 每 5 小时官网估算：Kimi 约 130 次 / GLM 约 1,900 次 / DS 约 … |
 | [MoLiFang](https://molifangapi.com/) | — | 🟢 可用 | — | — |
-| [ModelRush](https://modelrush.ai/) | — | 🟢 可用 | 图片生成 | 付费多模态 API 平台，提供文本、图片、视频和语音模型，OpenAI 兼容 API 地址为 https://api.… |
 | [NOFX](https://nofx.one/zh-CN) | — | 🟢 可用 | — | 任务制积分站 · 做任务领 API 积分，签到 / Discord / 邀请 / 发推都给分，免密码登录、无需绑卡 |
 | [Nagora](https://nagora.ai/) | — | 🟢 可用 | — | — |
 | [NexaHub AI](https://ai.nexahub.one/) | — | 🟢 可用 | — | — |
 | [Nexora API](https://asia.6901.top/) | — | 🟢 可用 | — | — |
-| [NiceAI](https://api.niceai.dev/) | — | 🟢 可用 | — | — |
 | [Nio](https://api.nio.gs/) | — | 🟢 可用 | OpenAI / Claude / Gemini | 收录 3 个模型 |
 | [NovAI](https://aiapi-pro.com/) | — | 🟢 可用 | — | — |
 | [OfApp.cn](https://api.ofapp.cn/) | — | 🟢 可用 | — | — |
 | [OmniAI](https://sub.omniai.cc/) | — | 🟢 可用 | — | GPT-6 系列 API 不限额度使用 · 免费公益站 · 通过 Telegram 机器人领取邀请码 |
 | [OmniRush](https://omnirush.ai/) | — | 🟢 可用 | — | 每周免费 50M tokens · 本页邀请额外 +5M · GPT 6 Astra / GPT 6 Sol / GP… |
 | [One API Pro Docs](http://doc.one-api.pro/) | — | 🟢 可用 | — | — |
-| [OneChats](https://chatapi.onechats.top/) | — | 🟢 可用 | OpenAI / Claude / Gemini | 收录 3 个模型 |
 | [OneHop](https://onehop.ai/) | — | 🟢 可用 | — | — |
-| [OpenModel](https://openmodel.ai/) | — | 🟢 可用 | — | — |
 | [OpenOx](https://openox.tech/) | — | 🟢 可用 | — | — |
 | [OpenPrice](https://openprice.club/) | — | 🟢 可用 | — | — |
 | [OrcaRouter](https://api.orcarouter.ai/) | — | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 收录 11 个模型 |
@@ -406,8 +404,8 @@
 | [Portdan AI](https://portdan.com/) | — | 🟢 可用 | — | 这个站活动比较多，目前有注册送额度、签到领额度的活动，新用户可以先去他们网站上领取些活动的免费额度，跑一跑自己的实际使… |
 | [PureAI](https://api.pureai.ink/) | — | 🟢 可用 | — | — |
 | [QCode.cc](https://qcode.cc/) | — | 🟢 可用 | — | — |
+| [Qzz](https://free.camila.qzz.io/) | — | 🟢 可用 | Gemini | 收录 1 个模型 |
 | [RLY/0](https://rly0.com/) | — | 🟢 可用 | — | — |
-| [RLY/0](https://api.rly0.com/) | — | 🟢 可用 | — | — |
 | [RawChat 公益站](https://new.sharedchat.cc/) | — | 🟢 可用 | — | Codex 公益站 · 每日 $50 额度池，0 点自动重置 |
 | [Redapi](https://redapi.vip/) | — | 🟢 可用 | — | 运营方自荐：Anthropic 与 OpenAI 双协议，宣称注册送 $5 站内余额，官网未提供可公开读取的价格接口，… |
 | [RelayCore](https://relaycore.cn/) | — | 🟢 可用 | — | OpenAI SDK 兼容的 AI API 网关，模型广场按分组列出最终价与基础价 |
@@ -471,11 +469,11 @@
 | [云间API CloudZone](https://cloudzone-api.cyou/) | — | 🟢 可用 | — | — |
 | [免费 AI 生图在线试用](https://yingtu.ai/) | — | 🟢 可用 | — | — |
 | [北洛API](https://beiluoxi.xyz/) | — | 🟢 可用 | — | 运营方自荐：公开定价 JSON 标注币种人民币、单位为每百万 Token，报价直接以人民币列出，分组含「全模型不降智-… |
-| [北辰中转站](https://bz.013.ltd/) | — | 🟢 可用 | — | — |
 | [南鸢 API](https://api.nanyuanapi.com/) | — | 🟢 可用 | DeepSeek | 收录 1 个模型 |
 | [可乐AI](https://code28.ccwu.cc/) | — | 🟢 可用 | GPT / Claude / Gemini / DeepSeek / Grok / Qwen / GL… | 收录 10 个模型 |
 | [吉吉不降智AI](https://jiji.cc/) | — | 🟢 可用 | — | 这家号称是主打全系列不降智，然后客服体验比较好，从选分组、配工具，客服都可以一对一指导 |
 | [君の公益](https://muyuan.do/) | — | 🟢 可用 | — | — |
+| [壹叁陆AI](https://000136.xyz/) | — | 🟢 可用 | — | — |
 | [夜总会](https://api.yezonghui.org/) | — | 🟢 可用 | — | — |
 | [夸父社 API](https://kuafushe.cc/) | — | 🟢 可用 | OpenAI / Gemini / DeepSeek / Kimi | OpenAI 与 Anthropic 双协议中转，覆盖 Claude、GPT、Gemini、DeepSeek、通义千问… |
 | [小畅AI](https://xcai.pages.dev/) | — | 🟢 可用 | — | — |
@@ -488,8 +486,6 @@
 | [斑马API](https://bmapi.020212.xyz/) | — | 🟢 可用 | — | — |
 | [新疆幻城网安](https://api.hcnsec.cn/) | — | 🟢 可用 | — | 公益网关 · 系统名「新疆幻城网安科技公益大模型安全网关」，签到 + 任务 + 邀请都能拿额度，注册即送 30000 … |
 | [灵眸AI 国际站：一个 Base URL，畅用全球旗舰大模型](https://api.lmuai.ai/) | — | 🟢 可用 | — | — |
-| [灵眸文档：Claude Code、Codex、Cursor 接入灵眸 AP…](https://docs.lmuai.ai/) | — | 🟢 可用 | — | — |
-| [灵算](https://lingsuan.si/) | — | 🟢 可用 | — | — |
 | [灵绘AI](https://xn--ai-xg4e312c.com/) | — | 🟢 可用 | — | — |
 | [猫咪魔法](https://api.aicatstudios.com/) | — | 🟢 可用 | — | — |
 | [老蹬公益站公告](https://88888.qzz.io/) | — | 🟢 可用 | — | — |
@@ -497,22 +493,33 @@
 | [速蹬](https://sudeng.cc/) | — | 🟢 可用 | — | 这个站支持 OpenAI、Claude等主流模型，提供文本对话、代码生成、图像生成及多模态能力 |
 | [钧临JunLin API](https://api-hub.asia/) | — | 🟢 可用 | — | — |
 | [首页 · BeeRouter](https://beerouter.ai/) | — | 🟢 可用 | — | — |
+| [黑与白公益站](https://cdk.hybgzs.com/) | — | 🟢 可用 | — | 公益/免费站 |
+| [27API](https://27api.com/) | — | 🟡 较慢 | — | 响应偏慢 |
 | [AIJWS](https://api.aijws.com/) | — | 🟡 较慢 | — | 响应偏慢 |
 | [AIZZZ](https://api.aizzz.xyz/) | — | 🟡 较慢 | MiniMax | GROK 0.2x，国产模型 0.3x、DeepSeek 0.7x，Gemini 0.3x，a |
 | [AnPin AI](https://anpin.ai/) | — | 🟡 较慢 | — | 响应偏慢 |
+| [BlockRun](https://blockrun.ai/) | — | 🟡 较慢 | — | 响应偏慢 |
+| [Code By AI](https://codebyai.net/) | — | 🟡 较慢 | OpenAI | 支持 OpenAI、Anthropic、Gemini 协议，官网列出 21 个模型（11 个 Claude、6 个 C… |
+| [FluxionAI](https://fluxionai.space/) | — | 🟡 较慢 | — | 这个站模型覆盖比较全面，主流模型基本都有支持，并通过多线路动态调度提升接口可用性，模型表现、响应时间和费用也可以在后台… |
 | [KKtoken AI](https://kktoken.cc/) | — | 🟡 较慢 | — | 公益/免费站，响应偏慢 |
 | [Kelivo](https://kelivo.psycheas.top/) | — | 🟡 较慢 | — | 响应偏慢 |
+| [ModelRush](https://modelrush.ai/) | — | 🟡 较慢 | 图片生成 | 付费多模态 API 平台，提供文本、图片、视频和语音模型，OpenAI 兼容 API 地址为 https://api.… |
+| [NiceAI](https://api.niceai.dev/) | — | 🟡 较慢 | — | 响应偏慢 |
+| [OneChats](https://chatapi.onechats.top/) | — | 🟡 较慢 | OpenAI / Claude / Gemini | 响应偏慢，收录 3 个模型 |
+| [OpenModel](https://openmodel.ai/) | — | 🟡 较慢 | — | 响应偏慢 |
 | [Orbelis](https://nova.vcrauo.com/) | — | 🟡 较慢 | — | 公益/免费站，响应偏慢 |
 | [Prime Relay](https://primerelay.online/) | — | 🟡 较慢 | — | 注册首日可获得 $20 额度，后续支持每日签到 |
+| [RLY/0](https://api.rly0.com/) | — | 🟡 较慢 | — | 响应偏慢 |
 | [TaBiAI](https://tabitoken.com/) | — | 🟡 较慢 | — | 公益/免费站，响应偏慢 |
 | [TokenLab](https://lemondata.cc/) | — | 🟡 较慢 | — | 响应偏慢 |
 | [Tokens Kingdom](https://tokenskingdom.com/) | — | 🟡 较慢 | — | 响应偏慢 |
 | [Zerouter](https://zerouter.ai/) | — | 🟡 较慢 | — | 运营方自荐：按量计费、无月费，公开价格页逐模型列出本站价与官方价，claude-opus-5-5 输入 $1.16、输… |
 | [zhtec](https://api1.zhtec.xyz/) | — | 🟡 较慢 | agnes-2.5-pro / agnes-2.0-flash / agnes-2.5… | 响应偏慢，收录 12 个模型 |
-| [壹叁陆AI](https://000136.xyz/) | — | 🟡 较慢 | — | 响应偏慢 |
+| [北辰中转站](https://bz.013.ltd/) | — | 🟡 较慢 | — | 响应偏慢 |
 | [引言 - levogat](https://levogat.apifox.cn/) | — | 🟡 较慢 | — | 响应偏慢 |
 | [柴柴AI](https://chaiai.cc/) | — | 🟡 较慢 | — | 响应偏慢 |
-| [黑与白公益站](https://cdk.hybgzs.com/) | — | 🟡 较慢 | — | 公益/免费站，响应偏慢 |
+| [灵眸文档：Claude Code、Codex、Cursor 接入灵眸 AP…](https://docs.lmuai.ai/) | — | 🟡 较慢 | — | 响应偏慢 |
+| [灵算](https://lingsuan.si/) | — | 🟡 较慢 | — | 响应偏慢 |
 | [35-aigcbest](https://35.aigcbest.top/) | — | 🔴 不可达 | OpenAI | 当前不可达，收录 1 个模型 |
 | [APIKEY.FUN](https://apikey.fun/) | — | 🔴 不可达 | Claude / Gemini / Grok / Kimi / DeepSeek | 用户补充模型覆盖全面、线路相对稳定且 Grok 价格友好，Grok 企业版页面显示 1x，按 Grok 4.6/4.5… |
 | [AgentRouter](https://agentrouter.org/) | — | 🔴 不可达 | — | AI Coding 公益站 · 注册即送额度，签到每日续命 |
@@ -539,8 +546,10 @@
 | [v3](https://api.v3.cm/) | — | 🔴 不可达 | OpenAI | 当前不可达，收录 1 个模型 |
 | [yunwu](https://yunwu.ai/) | — | 🔴 不可达 | — | 当前不可达 |
 | [千流 API](https://plusapi.cn/) | — | 🔴 不可达 | — | GPT-6.1 Sol 的 Codex-Gpt-1 分组 0.0478，Claude Sonnet 5.5 的 Kir… |
+| [合租巴士](https://hezu.ink/) | — | 🔴 不可达 | — | 当前不可达 |
+| [天天中转站](https://apitiantian.com/) | — | 🔴 不可达 | — | 这个站专注国产大模型，DeepSeek、GLM、Kimi、HY、MiniMax 等模型都有接入，目前国产模型全场 2 折 |
+| [星云智联API](https://api.xincloud.top/) | — | 🔴 不可达 | Claude / Gemini / DeepSeek / Qwen / GLM / Kimi / 豆包 | 当前不可达，收录 7 个模型 |
 | [杨的中转小站](https://ai.yangwang.name/) | — | 🔴 不可达 | — | Issue 自述为个人自建非盈利公益站：提供免费生图、每日低倍率 GPT-5.6 全模型 Plus 号，接入 Grok… |
-| [肖恩AI](https://free.supxh.xin/) | — | 🔴 不可达 | — | 免费大模型API · 注册送5000额度，每日签到1000~3000，邀请双方各得2000 |
 
 ---
 
